@@ -7,7 +7,7 @@ name = "Joplin"
 description.en = "Note taking and to-do with synchronisation capabilities"
 description.fr = "Prise de notes et de tâches avec capacités de synchronisation"
 
-version = "3.7.24~ynh1"
+version = "3.7.27~ynh1"
 
 maintainers = []
 
@@ -46,8 +46,8 @@ ram.runtime = "280M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/laurent22/joplin/archive/refs/tags/v3.7.24.tar.gz"
-    sha256 = "8d9de9ef14528259f182883a90f63f3ad4d7d44011e2c278496f958cb73cdf4d"
+    url = "https://github.com/laurent22/joplin/archive/refs/tags/v3.7.27.tar.gz"
+    sha256 = "fff3a077a8e1309a87c87c3da2128ed815206e8363c524a986d1338f94387823"
     autoupdate.strategy = "latest_github_release"
 
     [resources.system_user]
